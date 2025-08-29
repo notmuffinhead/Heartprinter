@@ -17,3 +17,4 @@
 /code/Cpp/trackstar_examples/
 /.vscode/
 /.vs/
+*/.vscode/*
